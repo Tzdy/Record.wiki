@@ -37,4 +37,6 @@ GET/POST,请求的方式。
 ### ontimeout
 通过监听XMLHttpRequest对象的timeout事件，调用的函数。当请求超时时触发。（超时后会先调用failure，再调用这个函数）。
 ### start，loading，end
-这三个函数
+* start函数的返回值决定了，是否进行ajax请求。
+* loading函数是在open后调用的
+* end函数是在success或failure前调用，即使不写这两个函数end也会执行。也可以理解为在对请求成功或失败作出处理前调用。
