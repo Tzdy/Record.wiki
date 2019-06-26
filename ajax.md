@@ -25,7 +25,7 @@ GET/POST,请求的方式。
 * true 为 异步
 * false 为 同步
 ### timeout
-不写这个属性默认6000ms超时后请求自动断开。
+不写这个属性默认null.
 ### success
 是readystate == 4 && status == 200时的回调函数。这个函数也可以理解为 **请求成功** 的回调
 
